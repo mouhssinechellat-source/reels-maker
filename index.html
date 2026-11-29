@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صانع ريلز وشورتس بإطار شفاف</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;700&family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="./ME.JPG">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>صانع ريلز وشورتس الفيديو الشفاف</h1>
+  <p class="sub">ضع فيديوك داخل قالب جاهز واكتب تعليقك ثم حمّل النتيجة</p>
+
+  <section class="card preview-card">
+    <div class="phone"><div class="stage" id="stage">
+      <video id="vid" playsinline muted loop></video>
+      <img id="frame" alt="">
+      <div class="cap top" id="capTop">Fact :</div>
+      <div class="cap bottom" id="capBottom">هذا هو العالم الحقيقي الذي لا يخبرك أحد به</div>
+    </div></div>
+  </section>
+
+  <section class="card">
+    <h2>اختر القالب الجاهز</h2>
+    <div class="strip" id="strip"></div>
+  </section>
+
+  <section class="card">
+    <h2>إعدادات الفيديو والنص</h2>
+    <div class="grid">
+      <div class="col">
+        <label>رفع مقطع الفيديو<input type="file" id="file" accept="video/*"></label>
+        <label>التعليق العلوي<input type="text" id="inTop" value="Fact :"></label>
+        <label>التعليق السفلي<textarea id="inBottom" rows="3">هذا هو العالم الحقيقي الذي لا يخبرك أحد به</textarea></label>
+        <label>نوع الخط
+          <select id="font">
+            <option value="Cairo">Cairo - كايرو</option>
+            <option value="Tajawal">Tajawal - تجوال</option>
+            <option value="Amiri">Amiri - أميري</option>
+            <option value="Reem Kufi">Reem Kufi - ريم كوفي</option>
+          </select></label>
+      </div>
+      <div class="col">
+        <label>التحريك الرأسي <b id="vY">0</b><input type="range" id="sY" min="-100" max="100" value="0"></label>
+        <label>التحريك الأفقي <b id="vX">0</b><input type="range" id="sX" min="-100" max="100" value="0"></label>
+        <label>الحجم <b id="vS">100</b>%<input type="range" id="sS" min="50" max="250" value="100"></label>
+      </div>
+    </div>
+    <button class="export" id="exportBtn">🎬 تصدير وتحميل الفيديو</button>
+    <div class="progress" id="progress" hidden><div id="bar"></div></div>
+    <p class="status" id="status"></p>
+  </section>
+
+  <section class="card guide">
+    <h2>دليل الاستخدام</h2>
+    <ol>
+      <li>اختر القالب المناسب لموضوعك من الشريط.</li>
+      <li>ارفع مقطع الفيديو وحرّكه بالأشرطة ليظهر داخل الفتحة الشفافة.</li>
+      <li>اكتب التعليق العلوي والسفلي واختر الخط.</li>
+      <li>اضغط زر التصدير وانتظر اكتمال شريط التقدم ثم حمّل الفيديو.</li>
+    </ol>
+  </section>
+</main>
+<script src="templates.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
